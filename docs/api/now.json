@@ -1,11 +1,11 @@
 {
   "spec_version": "0.7",
-  "utc": "2026-12-01T18:38:46Z",
-  "ats_canonical": "T+ Δ 20.9.5.3.77692",
-  "ats_display": "Δ20.9.5.3-77.6",
-  "integer_days": 20953,
-  "fraction_5digit": 77692,
-  "generated_at": "2026-12-01T18:38:46Z",
+  "utc": "2026-12-02T15:26:09Z",
+  "ats_canonical": "T+ Δ 20.9.5.4.64316",
+  "ats_display": "Δ20.9.5.4-64.3",
+  "integer_days": 20954,
+  "fraction_5digit": 64316,
+  "generated_at": "2026-12-02T15:26:09Z",
   "cadence_minutes": 60,
   "note": "Hourly snapshot, not a live endpoint. For real-time ATS, use the JS reference at /ATS/assets/js/ats.js or compute locally from the UTC field."
 }
